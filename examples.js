@@ -2612,3 +2612,531 @@ Object.assign(window.WORD_EXAMPLES, {
   "Wegen einer Gehirnerschütterung blieb sie zur Beobachtung im Krankenhaus."
  ]
 });
+
+// Individually authored B2 Beruf supplements; saved textbook examples retain priority.
+Object.assign(window.WORD_EXAMPLES, {
+  "feststellen": [
+    "Bei der Qualitätskontrolle konnten wir mehrere Mängel an der Lieferung feststellen.",
+    "Die Personalabteilung konnte im Gespräch feststellen, welche Fortbildung die Mitarbeiterin benötigt."
+  ],
+  "befriedigen": [
+    "Mit dem neuen Lieferservice können wir die Bedürfnisse unserer Kunden besser befriedigen.",
+    "Ein kostenloser Ersatz allein konnte den verärgerten Kunden nicht befriedigen."
+  ],
+  "ausschmücken": [
+    "Im Vorstellungsgespräch sollte man seine Berufserfahrung nicht mit erfundenen Einzelheiten ausschmücken.",
+    "Für das Firmenjubiläum wollen die Auszubildenden den Empfangsbereich mit selbst entworfenen Plakaten ausschmücken."
+  ],
+  "vorgehen": [
+    "Bei einer Reklamation müssen wir sachlich vorgehen und die Ursache dokumentieren.",
+    "Bevor wir die neue Anlage bestellen, besprechen wir gemeinsam, wie wir bei der Finanzierung vorgehen."
+  ],
+  "aufgeben": [
+    "Trotz der schwierigen Auftragslage will die Geschäftsführerin den Betrieb nicht aufgeben.",
+    "Die Verkäuferin möchte das beschädigte Paket noch heute bei der Post aufgeben."
+  ],
+  "die vergütung": [
+    "Die Vergütung für die Urlaubsvertretung wird im Arbeitsvertrag festgelegt.",
+    "Über die genaue Höhe der Vergütung sprechen wir im Einstellungsgespräch."
+  ],
+  "umfangreich": [
+    "Für die Einführung der neuen Software ist eine umfangreiche Schulung erforderlich.",
+    "Die Bewerberin verfügt über umfangreiche Fachkenntnisse in der Lagerlogistik."
+  ],
+  "die messmethode": [
+    "Die Ingenieurin erläutert die Messmethode, bevor sie die technischen Daten vergleicht.",
+    "Eine andere Messmethode könnte die Ursache der Qualitätsabweichung genauer zeigen."
+  ],
+  "aussagekräftig": [
+    "Ohne Angaben zum Zeitraum ist die Umsatzstatistik nicht aussagekräftig.",
+    "Die Rückmeldungen der Kunden waren so aussagekräftig, dass wir den Beratungsablauf geändert haben."
+  ],
+  "die erstellung": [
+    "Für die Erstellung des Dienstplans benötigt die Teamleiterin alle Urlaubsanträge.",
+    "Bei der Erstellung des Protokolls halfen mir die Notizen meiner Kollegin."
+  ],
+  "umfassen": [
+    "Die Aufgaben der Assistentin umfassen die Terminplanung und die Betreuung der Gäste.",
+    "Der Rundgang durch das Betriebsgelände soll auch das neue Zentrallager umfassen."
+  ],
+  "beinhalten": [
+    "Das Angebot muss auch die Kosten für die Montage beinhalten.",
+    "Die Stellenbeschreibung muss die Verantwortung für den Arbeitsschutz beinhalten."
+  ],
+  "der empfangsmitarbeiter": [
+    "Der Empfangsmitarbeiter händigt den Besuchern einen Ausweis aus."
+  ],
+  "entgegennehmen": [
+    "Kannst du die Lieferung entgegennehmen, während ich die Rechnung prüfe?",
+    "Am Empfang können Sie die vorbereiteten Unterlagen persönlich entgegennehmen."
+  ],
+  "die tageseinnahme": [
+    "Nach Ladenschluss vergleicht die Kassiererin die Tageseinnahme mit den Belegen."
+  ],
+  "auftreten": [
+    "Falls bei der Installation Fehler auftreten, wenden Sie sich an den Kundenservice.",
+    "Eine neue Kollegin soll bei der Betriebsversammlung als Sprecherin ihres Teams auftreten."
+  ],
+  "die umgangsformen": [
+    "Höfliche Umgangsformen erleichtern die Zusammenarbeit mit neuen Geschäftspartnern."
+  ],
+  "richten": [
+    "Bitte richten Sie Ihre Anfrage an die zuständige Personalabteilung.",
+    "Bei der Auswertung der Reklamationen müssen wir den Blick auf wiederkehrende Lieferprobleme richten."
+  ],
+  "erteilen": [
+    "Nur die Geschäftsführung darf die Genehmigung für diese Investition erteilen.",
+    "Die Ausbilderin wird den Azubis morgen einen neuen Arbeitsauftrag erteilen."
+  ],
+  "ausführen": [
+    "Der Techniker muss die Wartung nach den Sicherheitsvorschriften ausführen.",
+    "Die Spedition kann den Transport erst nach Erhalt der schriftlichen Bestätigung ausführen."
+  ],
+  "bekommen": [
+    "Nach der Einarbeitung bekommen neue Mitarbeiter Zugang zum Warenwirtschaftssystem."
+  ],
+  "stellen": [
+    "Für die Fortbildung möchte ich einen Antrag auf finanzielle Unterstützung stellen."
+  ],
+  "begleichen": [
+    "Bitte begleichen Sie die offene Rechnung innerhalb der vereinbarten Zahlungsfrist.",
+    "Nach Eingang der vollständigen Lieferung konnten wir den offenen Betrag begleichen."
+  ],
+  "ablehnen": [
+    "Der Betriebsrat wird den Vorschlag wegen der zusätzlichen Arbeitsbelastung ablehnen.",
+    "Die Kundin musste den angebotenen Termin wegen einer Dienstreise ablehnen."
+  ],
+  "machen": [
+    "Vor der Bestellung sollten wir einen Preisvergleich machen."
+  ],
+  "verkaufen": [
+    "Über den neuen Onlineshop können wir unsere Produkte auch im Ausland verkaufen."
+  ],
+  "reklamieren": [
+    "Der Kunde möchte die beschädigte Ware reklamieren und einen Ersatz erhalten.",
+    "Wenn die Ersatzteile nicht den technischen Daten entsprechen, sollten wir die Lieferung reklamieren."
+  ],
+  "liefern": [
+    "Die Spedition kann die bestellten Ersatzteile erst am Donnerstag liefern."
+  ],
+  "stoppen": [
+    "Bei einem Defekt muss die Schichtleiterin die Produktion sofort stoppen."
+  ],
+  "stornieren": [
+    "Wegen der Betriebsferien müssen wir die Hotelbuchung für die Dienstreise stornieren."
+  ],
+  "verursachen": [
+    "Fehlerhafte Lieferadressen können hohe zusätzliche Versandkosten verursachen."
+  ],
+  "beheben": [
+    "Bevor wir die Anlage einschalten, muss der Elektriker die Störung beheben.",
+    "Mit einer zusätzlichen Unterweisung wollen wir die Unsicherheit im Umgang mit der Maschine beheben."
+  ],
+  "tabellarisch": [
+    "Bitte stellen Sie die monatlichen Ausgaben tabellarisch dar."
+  ],
+  "das anschreiben": [
+    "Im Anschreiben erläutert die Bewerberin, warum ihre Fachkenntnisse zur Stelle passen."
+  ],
+  "der bezug": [
+    "Im Kundengespräch sollte der Bezug zwischen den Produkteigenschaften und dem tatsächlichen Bedarf deutlich werden."
+  ],
+  "anpassen": [
+    "Wir müssen den Dienstplan an die neuen Öffnungszeiten anpassen.",
+    "Der Vertriebsleiter möchte das Angebot an das Budget des Kunden anpassen."
+  ],
+  "weglassen": [
+    "Vertrauliche Kundendaten sollten Sie in der Präsentation weglassen."
+  ],
+  "beigefügt": [
+    "Die aktualisierte Preisliste ist der Auftragsbestätigung beigefügt."
+  ],
+  "sich unterhalten": [
+    "In der Mittagspause können sich die neuen Kollegen über ihre Erfahrungen unterhalten.",
+    "Nach dem Seminar möchte ich mich mit der Referentin über Fördermöglichkeiten unterhalten."
+  ],
+  "beherrschen": [
+    "Wer im Kundenservice arbeitet, sollte die wichtigsten Funktionen der Software beherrschen.",
+    "Bevor er Kunden selbstständig beraten darf, muss er die Produktinformationen sicher beherrschen."
+  ],
+  "erscheinen": [
+    "Der Artikel über unser Ausbildungsprogramm soll in der nächsten Ausgabe erscheinen.",
+    "Bitte erscheinen Sie pünktlich zur Sicherheitsunterweisung im Schulungsraum."
+  ],
+  "behindert": [
+    "Der Bewerber ist körperlich behindert und benötigt einen barrierefreien Arbeitsplatz."
+  ],
+  "vertrocknet": [
+    "Die Pflanzen im Eingangsbereich sind während der Betriebsferien vertrocknet."
+  ],
+  "die flexibilität": [
+    "Die Flexibilität des Teams hilft uns, kurzfristige Lieferprobleme zu bewältigen."
+  ],
+  "der ehrgeiz": [
+    "Ihr Ehrgeiz motiviert die Auszubildende, sich auf die Abschlussprüfung gründlich vorzubereiten."
+  ],
+  "die leistungsbereitschaft": [
+    "Die Leistungsbereitschaft der neuen Kollegin zeigt sich besonders bei anspruchsvollen Kundenaufträgen."
+  ],
+  "die kritikfähigkeit": [
+    "Kritikfähigkeit bedeutet auch, Verbesserungsvorschläge ruhig anzuhören und sachlich zu prüfen."
+  ],
+  "flexibel": [
+    "Bei kurzfristigen Terminänderungen müssen wir flexibel bleiben."
+  ],
+  "leistungsbereit": [
+    "Das Team ist leistungsbereit, braucht für den zusätzlichen Auftrag aber mehr Personal."
+  ],
+  "kritikfähig": [
+    "Eine Führungskraft sollte kritikfähig sein und eigene Fehler zugeben können."
+  ],
+  "verantwortlich": [
+    "Für die Kontrolle der eingehenden Rechnungen ist die Finanzbuchhaltung verantwortlich."
+  ],
+  "entlaufen": [
+    "Dem Tierpfleger ist während der Fütterung ein Hund entlaufen."
+  ],
+  "zeugen": [
+    "Die sorgfältig vorbereiteten Bewerbungsunterlagen zeugen von großem Interesse an der Stelle."
+  ],
+  "selbstständig": [
+    "Nach zwei Wochen Einarbeitung kann die Mitarbeiterin Bestellungen selbstständig bearbeiten."
+  ],
+  "sachlich": [
+    "Trotz der heftigen Kritik blieb der Abteilungsleiter sachlich."
+  ],
+  "mühsam": [
+    "Ohne digitale Lagerliste ist die Suche nach einzelnen Ersatzteilen mühsam."
+  ],
+  "deprimierend": [
+    "Nach mehreren Absagen fand die Bewerberin die Stellensuche zunehmend deprimierend."
+  ],
+  "deprimieren": [
+    "Wiederholte Misserfolge können Auszubildende deprimieren, deshalb ist regelmäßiges Feedback wichtig."
+  ],
+  "sich umhören": [
+    "Vor einem Berufswechsel möchte ich mich bei ehemaligen Kollegen umhören.",
+    "Die Projektleiterin will sich umhören, wer bereits Erfahrung mit der neuen Messmethode hat."
+  ],
+  "sich trauen": [
+    "Im nächsten Teamgespräch will sie sich trauen, einen eigenen Vorschlag zu machen.",
+    "Nach der Einarbeitung sollte der Azubi sich trauen, offene Fragen im Team anzusprechen."
+  ],
+  "die eigenverantwortung": [
+    "Im Homeoffice erfordert die Einhaltung der Termine viel Eigenverantwortung."
+  ],
+  "sowohl": [
+    "Für die Kundenberatung brauchen wir sowohl Fachkenntnisse als auch Kommunikationsfähigkeit."
+  ],
+  "die korrektheit": [
+    "Vor dem Versand überprüft die Sachbearbeiterin die Korrektheit der Kundendaten."
+  ],
+  "die aufstiegschance": [
+    "Die zusätzliche Qualifikation verbessert ihre Aufstiegschance innerhalb des Unternehmens."
+  ],
+  "umsetzen": [
+    "Bis zum nächsten Quartal wollen wir die Vorschläge zur Energieeinsparung umsetzen.",
+    "Wie können wir die Ergebnisse der Mitarbeiterbefragung im Arbeitsalltag umsetzen?"
+  ],
+  "die einstellung": [
+    "Vor der Einstellung eines neuen Mitarbeiters prüft die Personalabteilung seine Unterlagen."
+  ],
+  "die entlassung": [
+    "Die Entlassung mehrerer Beschäftigter wurde auf der Betriebsversammlung bekannt gegeben."
+  ],
+  "die beförderung": [
+    "Nach der Beförderung übernimmt sie die Verantwortung für die gesamte Abteilung."
+  ],
+  "die arbeitsbelastung": [
+    "Durch die Einführung klarer Zuständigkeiten lässt sich die Arbeitsbelastung besser verteilen."
+  ],
+  "die kündigungsfrist": [
+    "Bitte prüfen Sie die Kündigungsfrist, bevor Sie einen neuen Arbeitsvertrag unterschreiben."
+  ],
+  "die behauptung": [
+    "Für die Behauptung, dass die neue Maschine weniger Strom verbraucht, fehlen noch Messdaten."
+  ],
+  "die begründung": [
+    "Die Begründung für die Ablehnung des Urlaubsantrags war nicht nachvollziehbar."
+  ],
+  "die stellungnahme": [
+    "Die Geschäftsführung bittet den Betriebsrat um eine Stellungnahme zum neuen Schichtmodell."
+  ],
+  "die gegenargumentation": [
+    "In ihrer Gegenargumentation verweist die Kollegin auf die höheren Wartungskosten."
+  ],
+  "die schlussfolgerung": [
+    "Aus den Kundenbeschwerden ziehen wir die Schlussfolgerung, dass unsere Lieferzeiten zu lang sind."
+  ],
+  "der standpunkt": [
+    "Der Standpunkt der Personalabteilung wurde im Protokoll festgehalten."
+  ],
+  "die überzeugung": [
+    "Die Teamleiterin vertritt die Überzeugung, dass regelmäßige Fortbildungen die Qualität verbessern."
+  ],
+  "die einschränkung": [
+    "Wegen einer technischen Störung müssen Kunden mit einer Einschränkung des Onlineservices rechnen."
+  ],
+  "die auseinandersetzung": [
+    "Eine sachliche Auseinandersetzung mit den Verbesserungsvorschlägen kann dem ganzen Team helfen."
+  ],
+  "voraussetzen": [
+    "Die Arbeit im Labor kann fundierte Kenntnisse im Umgang mit Gefahrstoffen voraussetzen."
+  ],
+  "gewährleisten": [
+    "Ein zusätzlicher Bereitschaftsdienst soll die Versorgung der Kunden gewährleisten.",
+    "Regelmäßige Wartungen helfen uns, die Funktionsfähigkeit der Anlage zu gewährleisten."
+  ],
+  "berücksichtigen": [
+    "Bei der Schichtplanung müssen wir die vereinbarten Ruhezeiten berücksichtigen.",
+    "Im neuen Angebot sollten wir auch die gestiegenen Transportkosten berücksichtigen."
+  ],
+  "nachvollziehen": [
+    "Anhand der Belege kann die Buchhalterin jede einzelne Ausgabe nachvollziehen."
+  ],
+  "widerlegen": [
+    "Die aktuellen Verkaufszahlen können die Behauptung einer sinkenden Nachfrage widerlegen."
+  ],
+  "befürworten": [
+    "Die meisten Beschäftigten befürworten eine flexible Regelung der Arbeitszeit."
+  ],
+  "veranschaulichen": [
+    "Mit einem Diagramm möchte der Vertriebsleiter die Umsatzentwicklung veranschaulichen."
+  ],
+  "beeinträchtigen": [
+    "Ständige Unterbrechungen können die Konzentration und die Leistungsfähigkeit beeinträchtigen."
+  ],
+  "die gleichberechtigung": [
+    "Gleichberechtigung bedeutet im Betrieb auch gleiche Aufstiegschancen für alle Beschäftigten."
+  ],
+  "die benachteiligung": [
+    "Eine Benachteiligung wegen des Alters darf bei der Personalauswahl keine Rolle spielen."
+  ],
+  "die verpflichtung": [
+    "Mit der Unterschrift übernimmt der Auftragnehmer die Verpflichtung, den Liefertermin einzuhalten."
+  ],
+  "die gesetzgebung": [
+    "Änderungen in der Gesetzgebung können eine Anpassung unserer Arbeitsverträge erforderlich machen."
+  ],
+  "die auswirkung": [
+    "Die Auswirkung der neuen Öffnungszeiten auf den Umsatz wird nach drei Monaten geprüft."
+  ],
+  "die lebensbedingungen": [
+    "Bezahlbarer Wohnraum verbessert die Lebensbedingungen der Beschäftigten am neuen Standort."
+  ],
+  "die chancengleichheit": [
+    "Transparente Auswahlverfahren fördern die Chancengleichheit bei der Besetzung freier Stellen."
+  ],
+  "die nachhaltigkeit": [
+    "Bei der Auswahl der Verpackung achtet das Unternehmen stärker auf Nachhaltigkeit."
+  ],
+  "die leistungsfähigkeit": [
+    "Ausreichende Pausen helfen, die Leistungsfähigkeit während einer langen Schicht zu erhalten."
+  ],
+  "die eigeninitiative": [
+    "Mit ihrem Vorschlag zur Lagerorganisation zeigt die Auszubildende viel Eigeninitiative."
+  ],
+  "die fachkenntnisse": [
+    "Im Vorstellungsgespräch konnte er seine Fachkenntnisse anhand eines konkreten Projekts erläutern."
+  ],
+  "die lernbereitschaft": [
+    "Für den Umgang mit der neuen Abrechnungssoftware ist vor allem Lernbereitschaft wichtig."
+  ],
+  "die herangehensweise": [
+    "Wir vergleichen die Herangehensweise beider Teams, bevor wir den Arbeitsablauf ändern."
+  ],
+  "die umweltverschmutzung": [
+    "Eine fachgerechte Abfallentsorgung hilft, Umweltverschmutzung zu vermeiden."
+  ],
+  "der ressourcenverbrauch": [
+    "Die Wiederverwertung von Verpackungen senkt den Ressourcenverbrauch im Versand."
+  ],
+  "die energieversorgung": [
+    "Bei einem Ausfall der Energieversorgung übernimmt das Notstromaggregat die Versorgung der Anlage."
+  ],
+  "die abfallentsorgung": [
+    "Für die Abfallentsorgung auf dem Betriebsgelände ist ein externer Dienstleister zuständig."
+  ],
+  "die klimaveränderung": [
+    "Die Klimaveränderung stellt die Land- und Forstwirtschaft vor neue Herausforderungen."
+  ],
+  "die artenvielfalt": [
+    "Auf den unbebauten Flächen des Betriebsgeländes sollen Blühwiesen die Artenvielfalt fördern."
+  ],
+  "die wiederverwertung": [
+    "Beschädigte Kartons werden gesammelt und der Wiederverwertung zugeführt."
+  ],
+  "der klimaschutz": [
+    "Mit dem Umstieg auf erneuerbare Energien leistet der Betrieb einen Beitrag zum Klimaschutz."
+  ],
+  "die umweltbelastung": [
+    "Durch die Bündelung der Lieferungen wollen wir die Umweltbelastung verringern."
+  ],
+  "die wahrnehmung": [
+    "Die freundliche Begrüßung beeinflusst die Wahrnehmung unseres Kundenservices."
+  ],
+  "die selbstwahrnehmung": [
+    "Im Mitarbeitergespräch vergleichen wir die Selbstwahrnehmung mit den Rückmeldungen aus dem Team."
+  ],
+  "die überforderung": [
+    "Unklare Zuständigkeiten und zu viele gleichzeitige Aufträge können zu Überforderung führen."
+  ],
+  "die zufriedenheit": [
+    "Die Zufriedenheit unserer Kunden wird nach jeder abgeschlossenen Beratung erfasst."
+  ],
+  "die enttäuschung": [
+    "Nach der abgelehnten Bewerbung war die Enttäuschung groß, trotzdem suchte er weiter."
+  ],
+  "die rücksichtnahme": [
+    "Bei der Urlaubsplanung ist gegenseitige Rücksichtnahme besonders wichtig."
+  ],
+  "die wertschätzung": [
+    "Mit einem persönlichen Dank bringt die Teamleiterin ihre Wertschätzung zum Ausdruck."
+  ],
+  "die selbstverwirklichung": [
+    "Für manche Beschäftigte bietet eine verantwortungsvolle Tätigkeit auch Möglichkeiten zur Selbstverwirklichung."
+  ],
+  "die belastbarkeit": [
+    "Die Arbeit im Rettungsdienst erfordert neben Fachkenntnissen eine hohe Belastbarkeit."
+  ],
+  "die zuversicht": [
+    "Nach dem erfolgreichen Probelauf sieht die Projektleiterin der Einführung mit Zuversicht entgegen."
+  ],
+  "die ausgaben": [
+    "Die Ausgaben für Fortbildungen werden in der Finanzbuchhaltung gesondert erfasst."
+  ],
+  "die verschuldung": [
+    "Durch die hohe Verschuldung kann das Unternehmen derzeit keine neue Anlage finanzieren."
+  ],
+  "die steuererhöhung": [
+    "Eine Steuererhöhung könnte die geplante Investition zusätzlich verteuern."
+  ],
+  "die kaufkraft": [
+    "Sinkende Kaufkraft kann sich unmittelbar auf den Umsatz im Einzelhandel auswirken."
+  ],
+  "die inflation": [
+    "Wegen der Inflation verhandelt die Geschäftsführung mit den Lieferanten über neue Preise."
+  ],
+  "die finanzierung": [
+    "Für die Finanzierung des Erweiterungsbaus prüft die Bank unseren Businessplan."
+  ],
+  "die preisschwankung": [
+    "Eine starke Preisschwankung bei Rohstoffen erschwert die Kalkulation langfristiger Angebote."
+  ],
+  "folglich": [
+    "Die Lieferung ist unvollständig, folglich können wir den Auftrag noch nicht abschließen."
+  ],
+  "demzufolge": [
+    "Zwei Fachkräfte sind erkrankt; demzufolge muss die Schichtplanung angepasst werden."
+  ],
+  "hingegen": [
+    "Die Produktion arbeitet im Schichtdienst, die Verwaltung hingegen hat feste Bürozeiten."
+  ],
+  "insofern": [
+    "Der Vorschlag ist insofern sinnvoll, als er die Einarbeitung neuer Kollegen erleichtert."
+  ],
+  "sofern": [
+    "Wir können den Auftrag übernehmen, sofern die benötigten Ersatzteile rechtzeitig eintreffen."
+  ],
+  "zumal": [
+    "Eine zusätzliche Schulung ist sinnvoll, zumal mehrere Beschäftigte die Software noch nicht kennen."
+  ],
+  "demnach": [
+    "Alle Belege liegen vor; demnach kann die Buchhaltung die Erstattung veranlassen."
+  ],
+  "einerseits": [
+    "Einerseits spart die neue Anlage Energie, andererseits ist ihre Anschaffung teuer."
+  ],
+  "andererseits": [
+    "Die Lieferung ist dringend, andererseits müssen die vorgeschriebenen Ruhezeiten eingehalten werden."
+  ],
+  "nichtsdestotrotz": [
+    "Der erste Versuch ist gescheitert; nichtsdestotrotz hält das Team an seinem Ziel fest."
+  ],
+  "in betracht ziehen": [
+    "Bei längerem Personalmangel sollten wir die Einstellung weiterer Fachkräfte in Betracht ziehen."
+  ],
+  "darauf hinweisen": [
+    "Im Einführungsgespräch möchte ich darauf hinweisen, dass Schutzkleidung verpflichtend ist."
+  ],
+  "sich bewähren": [
+    "Das neue Verfahren muss sich zunächst im täglichen Kundenservice bewähren."
+  ],
+  "in anspruch nehmen": [
+    "Für die Anerkennung meines Berufsabschlusses möchte ich eine Beratung in Anspruch nehmen."
+  ],
+  "etwas in frage stellen": [
+    "Mit den neuen Messdaten möchte die Ingenieurin nicht die gesamte Untersuchung in Frage stellen."
+  ],
+  "etwas in kauf nehmen": [
+    "Für eine höhere Produktqualität müssen wir vorübergehend längere Lieferzeiten in Kauf nehmen."
+  ],
+  "zum ausdruck bringen": [
+    "Im Dankesschreiben möchte der Kunde seine Zufriedenheit mit der Beratung zum Ausdruck bringen."
+  ],
+  "der zuschuss": [
+    "Für die berufliche Weiterbildung beantragt die Mitarbeiterin einen Zuschuss."
+  ],
+  "die betriebsferien": [
+    "Während der Betriebsferien bleibt die Produktion geschlossen, der Kundendienst ist jedoch erreichbar."
+  ],
+  "der betriebsausweis": [
+    "Der Betriebsausweis muss beim Betreten des Werks vorgezeigt werden."
+  ],
+  "die anwesenheit": [
+    "Die Anwesenheit bei der Sicherheitsunterweisung wird schriftlich bestätigt."
+  ],
+  "die probezeit": [
+    "Während der Probezeit erhält die neue Kollegin regelmäßig Rückmeldungen zu ihrer Arbeit."
+  ],
+  "verpflichten": [
+    "Die neuen Sicherheitsbestimmungen verpflichten alle Beschäftigten zum Tragen eines Helms."
+  ],
+  "die unterweisung": [
+    "Vor dem ersten Einsatz an der Maschine findet eine praktische Unterweisung statt."
+  ],
+  "aushändigen": [
+    "Nach der Anmeldung wird die Empfangsmitarbeiterin Ihnen die Willkommensmappe aushändigen."
+  ],
+  "die einweisung": [
+    "Bei der Einweisung erklärt der Techniker die wichtigsten Funktionen der Anlage."
+  ],
+  "einweisen": [
+    "Eine erfahrene Kollegin wird die neue Mitarbeiterin in die Abrechnungssoftware einweisen."
+  ],
+  "die bestimmung": [
+    "Diese Bestimmung im Arbeitsvertrag regelt die Vergütung von Überstunden."
+  ],
+  "die willkommensmappe": [
+    "In der Willkommensmappe finden neue Beschäftigte den Dienstplan und wichtige Ansprechpartner."
+  ],
+  "die sicherheitsbestimmung": [
+    "Jede Sicherheitsbestimmung wird bei der Unterweisung anhand eines praktischen Beispiels erläutert."
+  ],
+  "der dienstplan": [
+    "Der Dienstplan für die nächste Woche hängt am schwarzen Brett."
+  ],
+  "der mitarbeiterausweis": [
+    "Mit dem Mitarbeiterausweis können Sie die Tür zum Lager öffnen."
+  ],
+  "die teeküche": [
+    "Bitte reinigen Sie die Kaffeemaschine in der Teeküche nach der Benutzung."
+  ],
+  "der arbeitsschutz": [
+    "Beim Arbeitsschutz geht es auch darum, Unfallrisiken frühzeitig zu erkennen."
+  ],
+  "das unfallrisiko": [
+    "Geeignete Schutzkleidung kann das Unfallrisiko bei Wartungsarbeiten verringern."
+  ],
+  "begrüßen": [
+    "Am ersten Arbeitstag wird die Abteilungsleiterin die neuen Auszubildenden persönlich begrüßen."
+  ],
+  "etw. auswerten": [
+    "Nach der Kundenbefragung müssen wir die Ergebnisse auswerten und Verbesserungsvorschläge für den Kundenservice erarbeiten.",
+    "Die Personalabteilung möchte die Rückmeldungen aus den Mitarbeitergesprächen auswerten, bevor sie weitere Fortbildungen plant."
+  ],
+  "die ladestation": [
+    "Die neue Ladestation auf dem Betriebsgelände wird mit Strom aus erneuerbaren Energien versorgt.",
+    "Der Außendienstmitarbeiter lädt seinen Dienstwagen an der Ladestation auf, während er den nächsten Kundentermin vorbereitet."
+  ]
+});
